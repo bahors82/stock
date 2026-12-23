@@ -1,0 +1,160 @@
+html, body, #root { height: 100%; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+.app-layout .ant-layout-header { background: #fff; padding: 0 24px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.app_layout_content_box { min-height: 360px; }
+.page-card { background: #fff; padding: 24px; }
+.page-title { font-size: 18px; font-weight: 600; margin-bottom: 16px; }
+.up { color: #f5222d; }
+.down { color: #52c41a; }
+
+.group-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 10px;
+  margin-bottom: 4px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background .2s;
+}
+.group-item:hover { background: #f5f5f5; }
+.group-item.active { background: #e6f7ff; color: #1890ff; font-weight: 600; }
+.group-item .group-count { margin-left: auto; color: #999; font-weight: normal; }
+.group-item .group-actions { margin-left: 8px; display: none; align-items: center; gap: 4px; }
+.group-item:hover .group-actions { display: inline-flex; }
+
+/* ---------- 项目内标签页栏 ---------- */
+.app-tags-view {
+  display: flex;
+  align-items: stretch;
+  height: 32px;
+  padding: 0 8px 0 12px;
+  background: #fafafa;
+  border-bottom: 1px solid #e8e8e8;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .03);
+  overflow: hidden;
+}
+
+.app-tags-scroll {
+  display: flex;
+  align-items: stretch;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.app-tags-scroll::-webkit-scrollbar { height: 4px; }
+.app-tags-scroll::-webkit-scrollbar-thumb { background: #d9d9d9; border-radius: 2px; }
+
+.app-tag {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  height: 32px;
+  min-width: 88px;
+  max-width: 200px;
+  padding: 0 6px 0 12px;
+  border-right: 1px solid #e8e8e8;
+  background: transparent;
+  color: #666;
+  font-size: 12px;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  transition: color .2s, background .2s;
+}
+
+/* 激活标签顶部高亮条 */
+.app-tag::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2px;
+  background: transparent;
+}
+
+.app-tag:hover { color: #1890ff; background: #f0f5ff; }
+
+.app-tag.active {
+  color: #1890ff;
+  background: #fff;
+  font-weight: 600;
+}
+
+.app-tag.active::before { background: #1890ff; }
+
+.app-tag-text {
+  flex: 1 1 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-tag-close {
+  flex: 0 0 auto;
+  margin-left: 4px;
+  padding: 1px;
+  font-size: 11px;
+  color: #bbb;
+  border-radius: 50%;
+}
+
+.app-tag-close:hover { color: #f5222d; background: #fff; }
+
+.app-tags-more {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 8px;
+  color: #999;
+  cursor: pointer;
+  border-left: 1px solid #e8e8e8;
+}
+
+.app-tags-more:hover { color: #1890ff; }
+
+.app-tags-menu-title { margin-left: 6px; }
+
+/* ---------- 页面缓存容器（标签切换不卸载页面） ---------- */
+.app-keep-alive { width: 100%; }
+.app-keep-page { width: 100%; }
+
+/* ---------- 看盘页：分组 hover 下拉 + 右边快捷分组 ---------- */
+.monitor-group-trigger {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 8px;
+  color: #1890ff;
+  font-size: 12px;
+  background: #e6f7ff;
+  border: 1px solid #91d5ff;
+  border-radius: 3px;
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+}
+.monitor-group-trigger:hover { background: #bae7ff; }
+
+.monitor-group-quick {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 8px;
+  color: #666;
+  font-size: 12px;
+  background: #fff;
+  border: 1px solid #d9d9d9;
+  border-radius: 3px;
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+  transition: color .2s, border-color .2s;
+}
+.monitor-group-quick:hover { color: #1890ff; border-color: #1890ff; }
+
+.monitor-group-menu .ant-dropdown-menu-item { font-size: 12px; padding: 5px 12px; }
+

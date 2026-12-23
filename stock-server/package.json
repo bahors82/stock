@@ -1,0 +1,35 @@
+{
+  "name": "stock-server",
+  "version": "1.0.0",
+  "description": "简易框架 - 后端服务（基于 Egg.js，保留菜单/权限骨架与定时任务示例）",
+  "private": true,
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "egg": "^3.34.0",
+    "egg-cors": "^2.2.4",
+    "egg-jwt": "^3.1.7",
+    "egg-mongoose": "^3.0.0",
+    "egg-scripts": "^3.1.0",
+    "moment": "^2.30.1",
+    "pinyin-pro": "^3.29.5",
+    "qs": "^6.13.0",
+    "svg-captcha": "^1.4.0"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "egg-bin": "^6.13.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.js start",
+    "start": "node scripts/serve.js start",
+    "stop": "node scripts/serve.js stop",
+    "restart": "node scripts/serve.js restart",
+    "status": "node scripts/serve.js status",
+    "seed": "node scripts/seed.js",
+    "lint": "eslint --ext .js app config scripts"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,19 @@
+{
+  "entry": "src/index.js",
+  "cssModulesExclude": ["src/index.less"],
+  "extraBabelPlugins": [
+    "transform-decorators-legacy",
+    "transform-runtime",
+    ["import", { "libraryName": "antd", "libraryDirectory": "es", "style": true }]
+  ],
+  "env": {
+    "development": {
+      "extraBabelPlugins": ["dva-hmr"],
+      "publicPath": ""
+    },
+    "production": {
+      "extraBabelPlugins": [],
+      "publicPath": ""
+    }
+  }
+}
