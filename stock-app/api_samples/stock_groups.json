@@ -1,0 +1,19 @@
+{
+  "code": 1,
+  "data": [
+    {
+      "id": "6b23acb166d7e710ff84ff8c",
+      "name": "默认分组",
+      "count": 4,
+      "isDefault": true,
+      "sort": 0
+    },
+    {
+      "id": "6b263f8566d7e710ff87bd74",
+      "name": "ALL",
+      "count": 34,
+      "isDefault": false,
+      "sort": 1797668740133
+    }
+  ]
+}

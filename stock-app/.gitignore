@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+build.log
+
+# Android build artifacts & caches
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+
+# Signing keys (never commit)
+*.keystore
+*.jks
+
+# Gradle distribution zips (wrapper jar & properties are kept)
+android/gradle/wrapper/*.zip
+android/gradle/wrapper/dists/

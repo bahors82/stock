@@ -1,0 +1,310 @@
+{
+  "code": 1,
+  "data": {
+    "date": "20261230",
+    "prevDate": "20261229",
+    "isFallback": false,
+    "stats": {
+      "limitUp": 41,
+      "limitDown": 47,
+      "brokenBoard": 18,
+      "sealRate": 69.5,
+      "brokenRate": 30.5,
+      "maxBoard": 3,
+      "lianbanCount": 8,
+      "premium": -0.31,
+      "ladder": [
+        {
+          "board": 1,
+          "count": 33
+        },
+        {
+          "board": 2,
+          "count": 7
+        },
+        {
+          "board": 3,
+          "count": 1
+        }
+      ]
+    },
+    "temperature": 34,
+    "factors": [
+      {
+        "name": "涨跌停强度",
+        "score": 0,
+        "max": 30
+      },
+      {
+        "name": "封板健康",
+        "score": 10.4,
+        "max": 15
+      },
+      {
+        "name": "昨日溢价",
+        "score": 0,
+        "max": 15
+      },
+      {
+        "name": "连板热度",
+        "score": 12,
+        "max": 15
+      },
+      {
+        "name": "空间高度",
+        "score": 12,
+        "max": 25
+      }
+    ],
+    "stage": {
+      "key": "ebb",
+      "name": "退潮",
+      "color": "#52c41a",
+      "rule": "温度 34 < 40",
+      "desc": "炸板率抬升、昨日涨停溢价转弱、高位股亏钱效应蔓延。",
+      "strategy": "空仓或轻仓，回避高位接力与反包，只做逆势活口或低位首板套利。"
+    },
+    "leaders": [
+      {
+        "code": "600665",
+        "name": "天地源",
+        "market": "SH",
+        "board": 3,
+        "industry": "房地产开",
+        "fund": 32453510,
+        "openTimes": 0,
+        "firstSeal": "09:25",
+        "lastSeal": "09:25"
+      },
+      {
+        "code": "000402",
+        "name": "金 融 街",
+        "market": "SZ",
+        "board": 2,
+        "industry": "房地产开",
+        "fund": 23372851,
+        "openTimes": 0,
+        "firstSeal": "09:25",
+        "lastSeal": "09:25"
+      },
+      {
+        "code": "002912",
+        "name": "中新赛克",
+        "market": "SZ",
+        "board": 2,
+        "industry": "计算机设",
+        "fund": 297249192,
+        "openTimes": 0,
+        "firstSeal": "09:25",
+        "lastSeal": "09:25"
+      },
+      {
+        "code": "000590",
+        "name": "古汉医药",
+        "market": "SZ",
+        "board": 2,
+        "industry": "中药Ⅱ",
+        "fund": 276130366,
+        "openTimes": 0,
+        "firstSeal": "09:30",
+        "lastSeal": "09:30"
+      },
+      {
+        "code": "300779",
+        "name": "惠城环保",
+        "market": "SZ",
+        "board": 2,
+        "industry": "环境治理",
+        "fund": 248985557,
+        "openTimes": 1,
+        "firstSeal": "09:30",
+        "lastSeal": "09:30"
+      },
+      {
+        "code": "003029",
+        "name": "吉大正元",
+        "market": "SZ",
+        "board": 2,
+        "industry": "软件开发",
+        "fund": 90438096,
+        "openTimes": 0,
+        "firstSeal": "09:30",
+        "lastSeal": "09:30"
+      },
+      {
+        "code": "002439",
+        "name": "启明星辰",
+        "market": "SZ",
+        "board": 2,
+        "industry": "软件开发",
+        "fund": 115799601,
+        "openTimes": 7,
+        "firstSeal": "09:48",
+        "lastSeal": "13:30"
+      },
+      {
+        "code": "605255",
+        "name": "天普股份",
+        "market": "SH",
+        "board": 2,
+        "industry": "汽车零部",
+        "fund": 2828969,
+        "openTimes": 1,
+        "firstSeal": "14:51",
+        "lastSeal": "14:51"
+      },
+      {
+        "code": "002482",
+        "name": "广田集团",
+        "market": "SZ",
+        "board": 1,
+        "industry": "装修装饰",
+        "fund": 26772430,
+        "openTimes": 2,
+        "firstSeal": "09:25",
+        "lastSeal": "13:34"
+      },
+      {
+        "code": "002543",
+        "name": "万和电气",
+        "market": "SZ",
+        "board": 1,
+        "industry": "厨卫电器",
+        "fund": 7421110,
+        "openTimes": 1,
+        "firstSeal": "09:25",
+        "lastSeal": "09:42"
+      },
+      {
+        "code": "600881",
+        "name": "亚泰集团",
+        "market": "SH",
+        "board": 1,
+        "industry": "综合Ⅱ",
+        "fund": 28565278,
+        "openTimes": 0,
+        "firstSeal": "09:30",
+        "lastSeal": "09:30"
+      },
+      {
+        "code": "002474",
+        "name": "榕基软件",
+        "market": "SZ",
+        "board": 1,
+        "industry": "IT服务Ⅱ",
+        "fund": 56756040,
+        "openTimes": 4,
+        "firstSeal": "09:30",
+        "lastSeal": "13:00"
+      }
+    ],
+    "industries": [
+      {
+        "name": "电池",
+        "count": 7
+      },
+      {
+        "name": "小金属",
+        "count": 3
+      },
+      {
+        "name": "房地产开",
+        "count": 2
+      },
+      {
+        "name": "IT服务Ⅱ",
+        "count": 2
+      },
+      {
+        "name": "软件开发",
+        "count": 2
+      },
+      {
+        "name": "专业工程",
+        "count": 2
+      },
+      {
+        "name": "装修建材",
+        "count": 2
+      },
+      {
+        "name": "装修装饰",
+        "count": 1
+      }
+    ],
+    "trend": [
+      {
+        "date": "20261217",
+        "limitUp": 48,
+        "limitDown": 8,
+        "maxBoard": 4
+      },
+      {
+        "date": "20261218",
+        "limitUp": 50,
+        "limitDown": 12,
+        "maxBoard": 3
+      },
+      {
+        "date": "20261221",
+        "limitUp": 86,
+        "limitDown": 10,
+        "maxBoard": 4
+      },
+      {
+        "date": "20261222",
+        "limitUp": 32,
+        "limitDown": 22,
+        "maxBoard": 4
+      },
+      {
+        "date": "20261223",
+        "limitUp": 32,
+        "limitDown": 24,
+        "maxBoard": 5
+      },
+      {
+        "date": "20261224",
+        "limitUp": 62,
+        "limitDown": 14,
+        "maxBoard": 3
+      },
+      {
+        "date": "20261225",
+        "limitUp": 24,
+        "limitDown": 66,
+        "maxBoard": 4
+      },
+      {
+        "date": "20261228",
+        "limitUp": 44,
+        "limitDown": 46,
+        "maxBoard": 3
+      },
+      {
+        "date": "20261229",
+        "limitUp": 60,
+        "limitDown": 15,
+        "maxBoard": 4
+      },
+      {
+        "date": "20261230",
+        "limitUp": 41,
+        "limitDown": 47,
+        "maxBoard": 3
+      }
+    ],
+    "updatedAt": "2026-12-30T12:36:30.162Z",
+    "fromSnapshot": false,
+    "availableDates": [
+      "20261230",
+      "20261229",
+      "20261228",
+      "20261225",
+      "20261224",
+      "20261223",
+      "20261222",
+      "20261221"
+    ]
+  }
+}

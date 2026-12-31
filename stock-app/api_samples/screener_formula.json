@@ -1,0 +1,71 @@
+{
+  "code": 1,
+  "data": [
+    {
+      "_id": "6b26320e66d7e710ff87a9b8",
+      "name": "天量战法",
+      "builtin": true,
+      "createdAt": "2026-12-19T07:28:13.182Z",
+      "description": "战法追势：当日量能创近半年（120个交易日）新高（严格大于前120日最大量能），且半年内天量事件仅出现1~2次（含当天），第3次及以后不再入选；并要求均线多头排列(MA5>MA10>MA20>MA30且收盘站上MA5)。已剔除 ST、创业板、科创板、北交所（仅沪深主板）；K线天数需250以上以保证半年内出现次数统计不失真；乖离率不设上限（天量股当天暴涨、股价天然远离MA20，设限会误杀目标股）。",
+      "formula": "天量事件:=V>REF(HHV(V,120),1);\n半年次数:=COUNT(天量事件,120);\nMA5C:=MA(C,5);\nMA10C:=MA(C,10);\nMA20C:=MA(C,20);\nMA30C:=MA(C,30);\n多头排列:=MA5C>MA10C AND MA10C>MA20C AND MA20C>MA30C AND C>MA5C;\nXG:天量事件 AND 半年次数<=2 AND 多头排列;",
+      "updatedAt": "2026-12-19T07:48:18.197Z"
+    },
+    {
+      "_id": "6b233be366d7e710ff846f4a",
+      "name": "涨停横巨量·A巨量启动",
+      "builtin": true,
+      "createdAt": "2026-12-17T01:33:19.780Z",
+      "description": "战法追涨：当日涨停/大阳+巨量(≥前20日均量2.5倍)+收盘创近20日新高+C>MA5>MA10，箭头日当天选出",
+      "formula": "\n量比阈:=2.5;\n涨幅阈:=6;\n收位阈:=70;\n新高系:=0.98;\n涨幅:=(C/REF(C,1)-1)*100;\n前20量:=REF(MA(V,20),1);\n量比:=IF(前20量>0,V/前20量,0);\n巨量:=量比>=量比阈;\n大涨:=涨幅>=涨幅阈;\n收位:=IF(H>L,(C-L)/(H-L)*100,100);\n强收:=收位>=收位阈;\n前20高:=REF(HHV(H,20),1);\n新高:=C>=前20高*新高系;\n多头:=C>MA(C,5) AND MA(C,5)>MA(C,10);\nXG:巨量 AND 大涨 AND 强收 AND 新高 AND 多头;\n",
+      "updatedAt": "2026-12-17T01:33:19.780Z"
+    },
+    {
+      "_id": "6b233be366d7e710ff846f50",
+      "name": "涨停横巨量·B回踩低吸",
+      "builtin": true,
+      "createdAt": "2026-12-17T01:33:19.780Z",
+      "description": "战法低吸：涨停后1~6日缩量回踩、不破涨停低点、收盘站MA10上方且MA10上行，涨停日创20日新高",
+      "formula": "\n回踩天:=6;\n缩量系:=0.9;\n低点系:=0.995;\n涨阈:=IF(NAMELIKE('ST') OR NAMELIKE('*ST'),4.6,IF(CODELIKE('300') OR CODELIKE('688'),19.3,IF(CODELIKE('8') OR CODELIKE('4'),29.3,9.5)));\nZT:=(C/REF(C,1)-1)*100>=涨阈 AND C>=H*0.999;\nD:=BARSLAST(ZT);\n回踩窗:=D>=1 AND D<=回踩天;\nZC:=REF(C,D);\nZL:=REF(L,D);\n小回调:=C<REF(C,1) AND C>=ZC*0.85;\n缩量:=V<REF(V,1)*缩量系;\n不破低:=L>=ZL*低点系;\n站稳10:=C>=MA(C,10);\n趋势在:=MA(C,5)>MA(C,10) AND MA(C,10)>REF(MA(C,10),D);\n突破前高:=ZC>=REF(HHV(H,20),D+1);\nXG:回踩窗 AND 小回调 AND 缩量 AND 不破低 AND 站稳10 AND 趋势在 AND 突破前高;\n",
+      "updatedAt": "2026-12-17T01:33:19.780Z"
+    },
+    {
+      "_id": "6b233be366d7e710ff846f52",
+      "name": "涨停横巨量·C横盘蓄势",
+      "builtin": true,
+      "createdAt": "2026-12-17T01:33:19.780Z",
+      "description": "战法本源：涨停后2~12日高位横盘、横盘期均量≥涨停前20日均量2倍、均线粘合不破MA20，蓄势待突破",
+      "formula": "\n横天上限:=12;\n横量倍:=2.0;\n振幅限:=0.12;\n低点系:=0.99;\n粘合阈:=8;\n涨阈:=IF(NAMELIKE('ST') OR NAMELIKE('*ST'),4.6,IF(CODELIKE('300') OR CODELIKE('688'),19.3,IF(CODELIKE('8') OR CODELIKE('4'),29.3,9.5)));\nZT:=(C/REF(C,1)-1)*100>=涨阈 AND C>=H*0.999;\nD:=BARSLAST(ZT);\n横窗:=D>=2 AND D<=横天上限;\nZC:=REF(C,D);\nZL:=REF(L,D);\n不破低:=L>=ZL*低点系;\n区间内:=C>=ZC*(1-振幅限) AND C<=ZC*(1+振幅限);\n横均量:=SUM(V,D)/D;\n前均量:=REF(MA(V,20),D+1);\n横巨量:=前均量>0 AND 横均量>=前均量*横量倍;\nMA5C:=MA(C,5);\nMA10C:=MA(C,10);\nMA20C:=MA(C,20);\n粘合:=(MAX(MAX(MA5C,MA10C),MA20C)-MIN(MIN(MA5C,MA10C),MA20C))/MA20C*100<=粘合阈;\n未破位:=C>=MA20C;\nXG:横窗 AND 不破低 AND 区间内 AND 横巨量 AND 粘合 AND 未破位;\n",
+      "updatedAt": "2026-12-17T01:33:19.780Z"
+    },
+    {
+      "_id": "6b23377b8630ad6584f626bb",
+      "description": "收盘创20日新高且成交量放大",
+      "builtin": false,
+      "name": "放量突破20日新高",
+      "formula": "C>=HHV(H,20) AND V>MA(V,5)*1.2",
+      "createdAt": "2026-12-17T01:14:35.552Z",
+      "updatedAt": "2026-12-17T01:14:35.552Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b23377b8630ad6584f626b8",
+      "description": "5日线上穿10日线",
+      "builtin": false,
+      "name": "均线金叉",
+      "formula": "M5:=MA(C,5);\nM10:=MA(C,10);\nXG:CROSS(M5,M10);",
+      "createdAt": "2026-12-17T01:14:35.479Z",
+      "updatedAt": "2026-12-17T01:14:35.479Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b23370e2d8a5772543e289e",
+      "description": "测试",
+      "builtin": false,
+      "name": "均线多头",
+      "formula": "C>MA(C,5) AND MA(C,5)>MA(C,10) AND MA(C,10)>MA(C,20)",
+      "createdAt": "2026-12-17T01:12:46.403Z",
+      "updatedAt": "2026-12-17T01:12:46.403Z",
+      "__v": 0
+    }
+  ]
+}

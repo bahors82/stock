@@ -1,0 +1,98 @@
+{
+  "code": 1,
+  "data": {
+    "id": "task_1798634287805_481",
+    "status": "done",
+    "progress": 100,
+    "total": 3052,
+    "scanned": 3052,
+    "count": 7,
+    "hits": [
+      {
+        "code": "600320",
+        "name": "振华重工",
+        "market": "SH",
+        "board": "MAIN_SH",
+        "price": 5.51,
+        "changePercent": 2.416,
+        "marketCap": 2908867.78037,
+        "isSt": false
+      },
+      {
+        "code": "002935",
+        "name": "天奥电子",
+        "market": "SZ",
+        "board": "MAIN_SZ",
+        "price": 16.25,
+        "changePercent": 4.233,
+        "marketCap": 685485.42075,
+        "isSt": false
+      },
+      {
+        "code": "002734",
+        "name": "利民股份",
+        "market": "SZ",
+        "board": "MAIN_SZ",
+        "price": 10.98,
+        "changePercent": 7.965,
+        "marketCap": 517842.618372,
+        "isSt": false
+      },
+      {
+        "code": "600073",
+        "name": "光明肉业",
+        "market": "SH",
+        "board": "MAIN_SH",
+        "price": 5.37,
+        "changePercent": 1.898,
+        "marketCap": 503560.726464,
+        "isSt": false
+      },
+      {
+        "code": "001332",
+        "name": "锡装股份",
+        "market": "SZ",
+        "board": "MAIN_SZ",
+        "price": 24.7,
+        "changePercent": 6.603,
+        "marketCap": 382074.42,
+        "isSt": false
+      },
+      {
+        "code": "000695",
+        "name": "滨海能源",
+        "market": "SZ",
+        "board": "MAIN_SZ",
+        "price": 11.4,
+        "changePercent": 10.039,
+        "marketCap": 265910.63046,
+        "isSt": false
+      },
+      {
+        "code": "000590",
+        "name": "古汉医药",
+        "market": "SZ",
+        "board": "MAIN_SZ",
+        "price": 8.07,
+        "changePercent": 9.946,
+        "marketCap": 193253.312469,
+        "isSt": false
+      }
+    ],
+    "error": null,
+    "cacheHits": 3052,
+    "netFetches": 0,
+    "concurrency": 10,
+    "biasLimit": 0,
+    "biasFiltered": 0,
+    "klineDays": 250,
+    "presetApplied": {
+      "board": "MAIN_ONLY",
+      "excludeSt": true,
+      "minKlineDays": 250,
+      "maxBias": 0,
+      "klineDays": 250
+    },
+    "elapsedMs": 468
+  }
+}

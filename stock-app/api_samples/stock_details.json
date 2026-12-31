@@ -1,0 +1,245 @@
+{
+  "code": 1,
+  "data": [
+    {
+      "time": "15:14:45",
+      "price": 7.11,
+      "change": 0,
+      "volume": 1,
+      "amount": 711,
+      "direction": "B"
+    },
+    {
+      "time": "15:14:30",
+      "price": 7.11,
+      "change": 0,
+      "volume": 1,
+      "amount": 711,
+      "direction": "B"
+    },
+    {
+      "time": "15:14:00",
+      "price": 7.11,
+      "change": 0,
+      "volume": 3,
+      "amount": 2133,
+      "direction": "B"
+    },
+    {
+      "time": "15:13:45",
+      "price": 7.11,
+      "change": 0,
+      "volume": 2,
+      "amount": 1422,
+      "direction": "B"
+    },
+    {
+      "time": "15:13:30",
+      "price": 7.11,
+      "change": 0,
+      "volume": 13,
+      "amount": 9243,
+      "direction": "B"
+    },
+    {
+      "time": "15:12:45",
+      "price": 7.11,
+      "change": 0,
+      "volume": 17,
+      "amount": 12087,
+      "direction": "B"
+    },
+    {
+      "time": "15:12:15",
+      "price": 7.11,
+      "change": 0,
+      "volume": 328,
+      "amount": 233208,
+      "direction": "B"
+    },
+    {
+      "time": "15:11:30",
+      "price": 7.11,
+      "change": 0,
+      "volume": 10,
+      "amount": 7110,
+      "direction": "B"
+    },
+    {
+      "time": "15:10:45",
+      "price": 7.11,
+      "change": 0,
+      "volume": 14,
+      "amount": 9954,
+      "direction": "B"
+    },
+    {
+      "time": "15:10:30",
+      "price": 7.11,
+      "change": 0,
+      "volume": 46,
+      "amount": 32706,
+      "direction": "B"
+    },
+    {
+      "time": "15:09:00",
+      "price": 7.11,
+      "change": 0,
+      "volume": 5,
+      "amount": 3555,
+      "direction": "B"
+    },
+    {
+      "time": "15:07:15",
+      "price": 7.11,
+      "change": 0,
+      "volume": 86,
+      "amount": 61146,
+      "direction": "B"
+    },
+    {
+      "time": "15:07:00",
+      "price": 7.11,
+      "change": 0,
+      "volume": 169,
+      "amount": 120159,
+      "direction": "B"
+    },
+    {
+      "time": "15:05:00",
+      "price": 7.11,
+      "change": 0,
+      "volume": 42,
+      "amount": 29862,
+      "direction": "M"
+    },
+    {
+      "time": "15:00:01",
+      "price": 7.11,
+      "change": 0,
+      "volume": 3961,
+      "amount": 2816271,
+      "direction": "M"
+    },
+    {
+      "time": "14:57:00",
+      "price": 7.11,
+      "change": 0,
+      "volume": 45,
+      "amount": 31995,
+      "direction": "B"
+    },
+    {
+      "time": "14:56:54",
+      "price": 7.11,
+      "change": 0,
+      "volume": 62,
+      "amount": 44082,
+      "direction": "B"
+    },
+    {
+      "time": "14:56:51",
+      "price": 7.11,
+      "change": 0,
+      "volume": 133,
+      "amount": 94563,
+      "direction": "B"
+    },
+    {
+      "time": "14:56:48",
+      "price": 7.11,
+      "change": 0,
+      "volume": 91,
+      "amount": 64701,
+      "direction": "B"
+    },
+    {
+      "time": "14:56:45",
+      "price": 7.11,
+      "change": 0,
+      "volume": 47,
+      "amount": 33417,
+      "direction": "B"
+    },
+    {
+      "time": "14:56:42",
+      "price": 7.11,
+      "change": 0,
+      "volume": 3,
+      "amount": 2133,
+      "direction": "B"
+    },
+    {
+      "time": "14:56:39",
+      "price": 7.11,
+      "change": 0,
+      "volume": 22,
+      "amount": 15642,
+      "direction": "B"
+    },
+    {
+      "time": "14:56:36",
+      "price": 7.11,
+      "change": 0,
+      "volume": 22,
+      "amount": 15642,
+      "direction": "B"
+    },
+    {
+      "time": "14:56:33",
+      "price": 7.11,
+      "change": 0,
+      "volume": 5,
+      "amount": 3555,
+      "direction": "B"
+    },
+    {
+      "time": "14:56:30",
+      "price": 7.11,
+      "change": 0,
+      "volume": 128,
+      "amount": 91008,
+      "direction": "B"
+    },
+    {
+      "time": "14:56:27",
+      "price": 7.11,
+      "change": 0,
+      "volume": 3,
+      "amount": 2133,
+      "direction": "B"
+    },
+    {
+      "time": "14:56:24",
+      "price": 7.11,
+      "change": 0,
+      "volume": 43,
+      "amount": 30573,
+      "direction": "B"
+    },
+    {
+      "time": "14:56:21",
+      "price": 7.11,
+      "change": 0,
+      "volume": 1,
+      "amount": 711,
+      "direction": "B"
+    },
+    {
+      "time": "14:56:18",
+      "price": 7.11,
+      "change": 0,
+      "volume": 160,
+      "amount": 113760,
+      "direction": "B"
+    },
+    {
+      "time": "14:56:15",
+      "price": 7.11,
+      "change": 0,
+      "volume": 20,
+      "amount": 14220,
+      "direction": "B"
+    }
+  ]
+}

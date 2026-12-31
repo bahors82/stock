@@ -1,0 +1,81 @@
+{
+  "code": 1,
+  "data": {
+    "name": "粤宏远Ａ",
+    "code": "000573",
+    "price": 7.11,
+    "change": -0.79,
+    "changePercent": -10,
+    "preClose": 7.9,
+    "open": 7.87,
+    "high": 7.88,
+    "low": 7.11,
+    "avg": 7.41,
+    "volume": 1361511,
+    "amount": 100915,
+    "turnover": 21.52,
+    "volumeRatio": 0.78,
+    "pe": 163.83,
+    "pb": 2.85,
+    "floatCap": 44.98,
+    "totalCap": 45.38,
+    "limitUp": 8.69,
+    "limitDown": 7.11,
+    "amplitude": 9.75,
+    "outer": 700687,
+    "inner": 660824,
+    "book": [
+      {
+        "side": "bid",
+        "price": 0,
+        "volume": 0
+      },
+      {
+        "side": "bid",
+        "price": 0,
+        "volume": 0
+      },
+      {
+        "side": "bid",
+        "price": 0,
+        "volume": 0
+      },
+      {
+        "side": "bid",
+        "price": 0,
+        "volume": 0
+      },
+      {
+        "side": "bid",
+        "price": 0,
+        "volume": 0
+      },
+      {
+        "side": "ask",
+        "price": 7.11,
+        "volume": 146051
+      },
+      {
+        "side": "ask",
+        "price": 7.12,
+        "volume": 1327
+      },
+      {
+        "side": "ask",
+        "price": 7.13,
+        "volume": 292
+      },
+      {
+        "side": "ask",
+        "price": 7.14,
+        "volume": 730
+      },
+      {
+        "side": "ask",
+        "price": 7.15,
+        "volume": 253
+      }
+    ],
+    "market": "SZ"
+  }
+}
